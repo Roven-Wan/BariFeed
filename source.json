@@ -1,0 +1,142 @@
+{
+  "name": "BariFeed",
+  "identifier": "io.github.roven-wan.barifeed",
+  "apps": [
+    {
+      "name": "iPadn",
+      "developerName": "mengangs",
+      "bundleIdentifier": "app.local.iPadn",
+      "iconURL": "https://github.com/mengangs.png",
+      "versions": [
+        {
+          "version": "2.3.5",
+          "buildVersion": "41",
+          "date": "2026-11-23T15:22:43Z",
+          "downloadURL": "https://github.com/mengangs/ipadn/releases/download/v2.3.5/iPadn-2.3.5-unsigned.ipa",
+          "size": 50052300,
+          "localizedDescription": "https://github.com/mengangs/ipadn/releases/tag/v2.3.5",
+          "minOSVersion": "16.0"
+        }
+      ],
+      "versionDate": "2026-11-23T15:22:43Z",
+      "versionDescription": "https://github.com/mengangs/ipadn/releases/tag/v2.3.5",
+      "_asset": "783441115-2026-11-23T15:22:42Z",
+      "version": "2.3.5",
+      "buildVersion": "41",
+      "date": "2026-11-23T15:22:43Z",
+      "downloadURL": "https://github.com/mengangs/ipadn/releases/download/v2.3.5/iPadn-2.3.5-unsigned.ipa",
+      "size": 50052300,
+      "localizedDescription": "https://github.com/mengangs/ipadn/releases/tag/v2.3.5",
+      "minOSVersion": "16.0"
+    },
+    {
+      "name": "LiveContainer",
+      "developerName": "LiveContainer",
+      "bundleIdentifier": "com.kdt.livecontainer",
+      "iconURL": "https://github.com/LiveContainer.png",
+      "versions": [
+        {
+          "version": "3.8.0",
+          "buildVersion": "3.8.0",
+          "date": "2026-07-17T07:44:20Z",
+          "downloadURL": "https://github.com/LiveContainer/LiveContainer/releases/download/3.8.0/LiveContainer.ipa",
+          "size": 4707271,
+          "localizedDescription": "https://github.com/LiveContainer/LiveContainer/releases/tag/3.8.0",
+          "minOSVersion": "15.0"
+        }
+      ],
+      "versionDate": "2026-07-17T07:44:20Z",
+      "versionDescription": "https://github.com/LiveContainer/LiveContainer/releases/tag/3.8.0",
+      "_asset": "480113563-2026-07-17T07:44:09Z",
+      "version": "3.8.0",
+      "buildVersion": "3.8.0",
+      "date": "2026-07-17T07:44:20Z",
+      "downloadURL": "https://github.com/LiveContainer/LiveContainer/releases/download/3.8.0/LiveContainer.ipa",
+      "size": 4707271,
+      "localizedDescription": "https://github.com/LiveContainer/LiveContainer/releases/tag/3.8.0",
+      "minOSVersion": "15.0"
+    },
+    {
+      "name": "Force Duo",
+      "developerName": "34306",
+      "bundleIdentifier": "com.34306.forceDuo",
+      "iconURL": "https://github.com/34306.png",
+      "versions": [
+        {
+          "version": "2.1",
+          "buildVersion": "3",
+          "date": "2026-12-13T17:56:08Z",
+          "downloadURL": "https://github.com/34306/ForceDuoApp/releases/download/2.1/ForceDuo-2.1-unsigned.ipa",
+          "size": 534724,
+          "localizedDescription": "https://github.com/34306/ForceDuoApp/releases/tag/2.1",
+          "minOSVersion": "27.0"
+        }
+      ],
+      "versionDate": "2026-12-13T17:56:08Z",
+      "versionDescription": "https://github.com/34306/ForceDuoApp/releases/tag/2.1",
+      "_asset": "875719668-2026-12-13T17:56:06Z",
+      "version": "2.1",
+      "buildVersion": "3",
+      "date": "2026-12-13T17:56:08Z",
+      "downloadURL": "https://github.com/34306/ForceDuoApp/releases/download/2.1/ForceDuo-2.1-unsigned.ipa",
+      "size": 534724,
+      "localizedDescription": "https://github.com/34306/ForceDuoApp/releases/tag/2.1",
+      "minOSVersion": "27.0"
+    },
+    {
+      "name": "Facet",
+      "developerName": "huami1314",
+      "bundleIdentifier": "com.huami.facet",
+      "iconURL": "https://github.com/huami1314.png",
+      "versions": [
+        {
+          "version": "0.2.6",
+          "buildVersion": "1",
+          "date": "2026-12-20T17:15:54Z",
+          "downloadURL": "https://github.com/huami1314/Facet/releases/download/v0.2.6/Facet_0.2.6.ipa",
+          "size": 2621336,
+          "localizedDescription": "https://github.com/huami1314/Facet/releases/tag/v0.2.6",
+          "minOSVersion": "16.0"
+        }
+      ],
+      "versionDate": "2026-12-20T17:15:54Z",
+      "versionDescription": "https://github.com/huami1314/Facet/releases/tag/v0.2.6",
+      "_asset": "911878767-2026-12-20T18:00:18Z",
+      "version": "0.2.6",
+      "buildVersion": "1",
+      "date": "2026-12-20T17:15:54Z",
+      "downloadURL": "https://github.com/huami1314/Facet/releases/download/v0.2.6/Facet_0.2.6.ipa",
+      "size": 2621336,
+      "localizedDescription": "https://github.com/huami1314/Facet/releases/tag/v0.2.6",
+      "minOSVersion": "16.0"
+    },
+    {
+      "name": "WQ Files",
+      "developerName": "kolbicz",
+      "bundleIdentifier": "cz.kolbi.wqfiles",
+      "iconURL": "https://github.com/kolbicz.png",
+      "versions": [
+        {
+          "version": "0.9.90",
+          "buildVersion": "144",
+          "date": "2026-12-22T12:24:13Z",
+          "downloadURL": "https://github.com/kolbicz/WQFiles/releases/download/v0.9.90/WQFiles.ipa",
+          "size": 4304521,
+          "localizedDescription": "https://github.com/kolbicz/WQFiles/releases/tag/v0.9.90",
+          "minOSVersion": "15.0"
+        }
+      ],
+      "versionDate": "2026-12-22T12:24:13Z",
+      "versionDescription": "https://github.com/kolbicz/WQFiles/releases/tag/v0.9.90",
+      "_asset": "921482794-2026-12-22T12:24:11Z",
+      "version": "0.9.90",
+      "buildVersion": "144",
+      "date": "2026-12-22T12:24:13Z",
+      "downloadURL": "https://github.com/kolbicz/WQFiles/releases/download/v0.9.90/WQFiles.ipa",
+      "size": 4304521,
+      "localizedDescription": "https://github.com/kolbicz/WQFiles/releases/tag/v0.9.90",
+      "minOSVersion": "15.0"
+    }
+  ],
+  "news": []
+}
