@@ -1,0 +1,5 @@
+mengangs/ipadn iPadn-*-unsigned.ipa app.local.iPadn
+LiveContainer/LiveContainer LiveContainer.ipa com.kdt.livecontainer
+34306/ForceDuoApp ForceDuo-*-unsigned.ipa com.34306.forceDuo
+huami1314/Facet Facet_*.ipa com.huami.facet
+kolbicz/WQFiles WQFiles.ipa cz.kolbi.wqfiles
