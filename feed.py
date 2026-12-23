@@ -19,11 +19,21 @@ def select(release,pattern):
     require(len(candidates)==1,'Specify one IPA in apps.txt. Assets: '+repr([a['name'] for a in release['assets']])[:500])
     return candidates[0]
 
+ICON_PATHS = {
+    "mengangs/ipadn": "docs/images/icon.png",
+    "LiveContainer/LiveContainer": "Resources/Assets.xcassets/AppIcon.appiconset/AppIcon1024.png",
+    "34306/ForceDuoApp": "ForceDuoApp/Sources/Assets.xcassets/AppIcon.appiconset/ForceDuoIcon.png",
+    "huami1314/Facet": "Sources/Assets.xcassets/AppIcon.appiconset/AppIcon.png",
+    "kolbicz/WQFiles": "icons/AppIcon1024.png"
+}
+
 def app(line,previous):
     repo, *opts=line.split()
     repo=repo.removeprefix('https://github.com/').removesuffix('/').removesuffix('/releases')
     require(re.fullmatch(r'[\w-]+/[\w.-]+',repo,re.ASCII) and len(opts)<=2,'Check apps.txt')
     owner,name=repo.split('/')
+    icon = ('https://raw.githubusercontent.com/'+repo+'/HEAD/'+ICON_PATHS[repo]
+            if repo in ICON_PATHS else 'https://github.com/'+owner+'.png')
     with request('https://api.github.com/repos/'+repo+'/releases/latest') as r:
         release=json.load(r)
     a=select(release,opts[0] if opts else '*')
@@ -34,7 +44,7 @@ def app(line,previous):
     stamp=str(a['id'])+'-'+a['updated_at']
     if old and old.get('_asset')==stamp and old['downloadURL']==url:
         require(not expected or expected==old['bundleIdentifier'],'Bundle ID mismatch')
-        return old
+        return dict(old, iconURL=icon)
     require(0<a['size']<=1073741824,'IPA size outside 1 GiB limit')
     with tempfile.TemporaryFile() as f, request(url) as r:
         while chunk:=r.read(1024*1024):
@@ -49,7 +59,7 @@ def app(line,previous):
     if p.get('MinimumOSVersion'):
         v['minOSVersion']=p['MinimumOSVersion']
     return dict(name=p.get('CFBundleDisplayName') or p.get('CFBundleName') or name,
-                developerName=owner,bundleIdentifier=bid,iconURL='https://github.com/'+owner+'.png',
+                developerName=owner,bundleIdentifier=bid,iconURL=icon,
                 versions=[v],versionDate=v['date'],versionDescription=v['localizedDescription'],_asset=stamp,**v)
 
 def main():
