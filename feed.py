@@ -24,7 +24,8 @@ ICON_PATHS = {
     "LiveContainer/LiveContainer": "Resources/Assets.xcassets/AppIcon.appiconset/AppIcon1024.png",
     "34306/ForceDuoApp": "ForceDuoApp/Sources/Assets.xcassets/AppIcon.appiconset/ForceDuoIcon.png",
     "huami1314/Facet": "Sources/Assets.xcassets/AppIcon.appiconset/AppIcon.png",
-    "kolbicz/WQFiles": "icons/AppIcon1024.png"
+    "kolbicz/WQFiles": "icons/AppIcon1024.png",
+    "zxfccmm4/CardAtlas": "docs/assets/icon.png"
 }
 
 def app(line,previous):
